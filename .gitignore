@@ -1,0 +1,5 @@
+*.class
+*.jar
+out/
+# 三合一工具运行时目录：含 RSA 私钥、密文与操作日志，严禁提交
+SecureFileData/
